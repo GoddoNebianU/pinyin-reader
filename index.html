@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<textarea id="t" rows="12" cols="60"></textarea><br>
+<button id="b">显示拼音</button>
+<div id="o"></div>
+<script src="https://cdn.jsdelivr.net/gh/sxei/pinyinjs@master/dict/pinyin_dict_withtone.js"></script>
+<script>
+  const D = pinyin_dict_withtone.split(',');
+  b.onclick = () => {
+    o.textContent = '';
+    for (const c of t.value) {
+      if (c === '\n') { o.appendChild(document.createElement('br')); continue; }
+      const code = c.charCodeAt(0);
+      const py = (D[code - 0x4E00] || '').split(' ')[0];
+      if (code >= 0x4E00 && code <= 0x9FA5 && py) {
+        const ruby = document.createElement('ruby');
+        ruby.textContent = c;
+        const rt = document.createElement('rt'); rt.textContent = py;
+        ruby.appendChild(rt);
+        o.appendChild(ruby);
+      } else {
+        o.appendChild(document.createTextNode(c));
+      }
+    }
+  };
+</script>
