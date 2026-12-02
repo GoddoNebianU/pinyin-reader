@@ -1,5 +1,10 @@
 # 拼音阅读器（pinyin-reader）
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![No Build](https://img.shields.io/badge/build-zero-2ea44f)](index.html)
+
 一个单文件、零构建的中文拼音阅读小工具。在文本框中粘贴中文文本，点击按钮即可在汉字上方标注拼音（使用 HTML `<ruby>` 注音），方便阅读或学习中文。
 
 ## 特性
